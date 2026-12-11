@@ -3,9 +3,11 @@
 
 Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
 
-| Folder | Contents |
+### Integrations and applications
+
+| Example or folder | What it provides |
 | --- | --- |
-| [Home Assistant](Home%20Assistant/) | Home Assistant or ESPHome examples and configuration. |
+| [Home Assistant](Home%20Assistant/) | Home Assistant and ESPHome configuration or component examples for this board. |
 <!-- /ditronix-code-index -->
 
 **IPEC ESP32 ATM90E32 IoT Power Energy Monitor and Controller**
