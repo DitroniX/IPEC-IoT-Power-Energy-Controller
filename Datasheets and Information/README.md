@@ -1,3 +1,73 @@
+# IPEC Power and Energy Controller datasheets and design information
+
+<!-- ditronix-resource-guide -->
+
+Hardware reference files, component documents and design graphics available in this folder.
+
+[IPEC Power and Energy Controller documentation](https://ditronix.github.io/projects/ipec/) · [Certification](../Certification/README.md)
+
+## Schematics and system overviews (PDF)
+
+- [IPEC ESP32E ATM90E32 SDK 1.2306.101 - BETA Schematic](IPEC%20ESP32E%20ATM90E32%20SDK%201.2306.101%20-%20BETA%20Schematic.pdf)
+- [IPEC ESP32E ATM90E32 SDK Production 1.2308.103P - Schematic](IPEC%20ESP32E%20ATM90E32%20SDK%20Production%201.2308.103P%20-%20Schematic.pdf)
+- [IPEC ESP32UE ATM90E32 SDK Production 1.2308.103P - Schematic](IPEC%20ESP32UE%20ATM90E32%20SDK%20Production%201.2308.103P%20-%20Schematic.pdf)
+
+## Datasheets, manuals and reference PDFs
+
+- [AP63203WU-7 3v3 2A 32V Datasheet](AP63203WU-7%203v3%202A%2032V%20Datasheet.pdf)
+- [AT24C32-64 EEPROM Datasheet](AT24C32-64%20EEPROM%20Datasheet.pdf)
+- [Atmel M90E32AS Datasheet (Annotated)](Atmel%20M90E32AS%20Datasheet%20%28Annotated%29.pdf)
+- [Atmel M90E36A Datasheet (Annotated)](Atmel%20M90E36A%20Datasheet%20%28Annotated%29.pdf)
+- [Atmel-46003-SE-M90E32AS-Datasheet](Atmel-46003-SE-M90E32AS-Datasheet.pdf)
+- [Atmel-46004-SE-M90E36A-Datasheet](Atmel-46004-SE-M90E36A-Datasheet.pdf)
+- [Atmel-46103-SE-M90E32AS-ApplicationNote](Atmel-46103-SE-M90E32AS-ApplicationNote.pdf)
+- [Atmel-46104-SE-M90E36A- ApplicationNote](Atmel-46104-SE-M90E36A-%20ApplicationNote%20.pdf)
+- [CH340 USB UART Interface Datasheet](CH340%20USB%20UART%20Interface%20Datasheet.PDF)
+- [DitroniX.net Power Energy Monitor Boards SDK Overview](DitroniX.net%20Power%20Energy%20Monitor%20Boards%20SDK%20Overview.pdf)
+- [DitroniX.net STEM Energy Monitors SDK Board Options](DitroniX.net%20STEM%20Energy%20Monitors%20SDK%20Board%20Options.pdf)
+- [ESP32-WROOM-32E Datasheet](ESP32-WROOM-32E%20Datasheet.pdf)
+- [GreenBrook DAT01A Transformer](GreenBrook%20DAT01A%20Transformer.pdf)
+- [Microchip Platform Energy Monitors](Microchip%20Platform%20Energy%20Monitors.pdf)
+- [Microchip-ATM90E3x Brochure](Microchip-ATM90E3x%20Brochure.pdf)
+- [SCT013-000-100A-50mA](SCT013-000-100A-50mA.pdf)
+- [SCT013-005-0-5A-0-1V](SCT013-005-0-5A-0-1V.pdf)
+- [SCT013-010-0-10A-0-1V](SCT013-010-0-10A-0-1V.pdf)
+- [SCT013-015-0-15A-0-1V](SCT013-015-0-15A-0-1V.pdf)
+- [SCT013-020-0-20A-0-1V](SCT013-020-0-20A-0-1V.pdf)
+- [SCT013-025-0-25A-0-1V](SCT013-025-0-25A-0-1V.pdf)
+- [SCT013-030-0-30A-0-1V](SCT013-030-0-30A-0-1V.pdf)
+- [SCT013-050-0-50A-0-1V](SCT013-050-0-50A-0-1V.pdf)
+- [SCT013-060-0-60A-0-1V](SCT013-060-0-60A-0-1V.pdf)
+- [SCT013-100-100A-1V](SCT013-100-100A-1V.pdf)
+- [YHDC SCT013 CT Current Clamp Datasheet](YHDC%20SCT013%20CT%20Current%20Clamp%20Datasheet.pdf)
+- [YHDC SCT013 CT Current Clamp Test Report](YHDC%20SCT013%20CT%20Current%20Clamp%20Test%20Report.pdf)
+
+## Board graphics and illustrations
+
+- [DitroniX.net Power Energy Monitor Boards SDK Overview](DitroniX.net%20Power%20Energy%20Monitor%20Boards%20SDK%20Overview.jpg)
+- [DitroniX.net STEM Energy Monitors SDK Board Options](DitroniX.net%20STEM%20Energy%20Monitors%20SDK%20Board%20Options.jpg)
+- [DitroniX.net STEM IoT eBay](DitroniX.net%20STEM%20IoT%20eBay.jpg)
+- [IPEC Board Bring Up and Calibration Testing](IPEC%20Board%20Bring%20Up%20and%20Calibration%20Testing.jpg)
+- [IPEC Board Bring Up and Testing](IPEC%20Board%20Bring%20Up%20and%20Testing.jpg)
+- [IPEC Boards Prepared](IPEC%20Boards%20Prepared.jpg)
+- [IPEC ESP32E ATM90E32 SDK 1.2306.101 - 3D](IPEC%20ESP32E%20ATM90E32%20SDK%201.2306.101%20-%203D.jpg)
+- [IPEC ESP32E ATM90E32 SDK Production 1.2307.102P - Board Angled](IPEC%20ESP32E%20ATM90E32%20SDK%20Production%201.2307.102P%20-%20Board%20Angled.jpg)
+- [IPEC ESP32E ATM90E32 SDK Production 1.2307.102P - Board](IPEC%20ESP32E%20ATM90E32%20SDK%20Production%201.2307.102P%20-%20Board.jpg)
+- [IPEC ESP32E ATM90E32 SDK Production 1.2307.102P - Kit Angled](IPEC%20ESP32E%20ATM90E32%20SDK%20Production%201.2307.102P%20-%20Kit%20Angled.jpg)
+- [IPEC ESP32E ATM90E32 SDK Production 1.2308.103P - PCB Components](IPEC%20ESP32E%20ATM90E32%20SDK%20Production%201.2308.103P%20-%20PCB%20Components.png)
+- [IPEC ESP32UE ATM90E32 SDK Production 1.2307.102P - Board Angled](IPEC%20ESP32UE%20ATM90E32%20SDK%20Production%201.2307.102P%20-%20Board%20Angled.jpg)
+- [IPEC ESP32UE ATM90E32 SDK Production 1.2307.102P - Board](IPEC%20ESP32UE%20ATM90E32%20SDK%20Production%201.2307.102P%20-%20Board.jpg)
+- [IPEC ESP32UE ATM90E32 SDK Production 1.2307.102P - Kit Angled](IPEC%20ESP32UE%20ATM90E32%20SDK%20Production%201.2307.102P%20-%20Kit%20Angled.jpg)
+- [IPEC ESP32UE ATM90E32 SDK Production 1.2308.103P - Schematic](IPEC%20ESP32UE%20ATM90E32%20SDK%20Production%201.2308.103P%20-%20Schematic.png)
+- [IPEC Power Energy Monitor Board Overview](IPEC%20Power%20Energy%20Monitor%20Board%20Overview.jpg)
+
+## Other documents and files
+
+- [Thumbs](Thumbs.db)
+- [Transformer Info](Transformer%20Info.txt)
+
+## Repository notes
+
 **IPEC ESP32 ATM90E32 IoT Power Energy Controller and Monitor SDK**
 
 ------------
@@ -7,7 +77,7 @@ This folder contains applicable datasheets and IPEC design information.
 
 
 
-## **Further Information**
+#### **Further Information**
 
 Additional information, and other technical details on this project, may be found in the related repository pages.
 
@@ -23,26 +93,6 @@ Additional information, and other technical details on this project, may be foun
  - **Discussions** *(Related Repository User Discussion Forum)*
  - **Issues** *(Related Repository Technical Issues and Fixes)*
 
-***
+---
 
-We value our Customers, Users of our designs and STEM Communities, all over the World . Should you have any other questions, or feedback to share to others, please feel free to:
-
-* Visit the related [Project](https://github.com/DitroniX?tab=repositories) *plus the related* **Discussions** and **Wiki** Pages.  See tab in each separate repository.
-* **Project Community Information** can be found at https://www.hackster.io/DitroniX
-* [DitroniX.net Website - Contact Us](https://ditronix.net/contact/)
-* **Twitter**: [https://twitter.com/DitroniX](https://twitter.com/DitroniX)
-* [Supporting the STEM Projects - BuyMeACoffee](https://www.buymeacoffee.com/DitroniX)
-*  **LinkedIN**: [https://www.linkedin.com/in/g8puo/](https://www.linkedin.com/in/g8puo/)
-
-***Dave Williams, Maidstone, UK.***
-
-Electronics Engineer | Software Developer | R&D Support | RF Engineering | Product Certification and Testing | STEM Ambassador
-
-## STEM
-
-**Supporting [STEM Learning](https://www.stem.org.uk/)**
-
-Life is one long exciting learning curve, help others by setting the seed to knowledge.
-
-![DitroniX Supporting STEM](https://hackster.imgix.net/uploads/attachments/1606838/stem_ambassador_-_100_volunteer_badge_edxfxlrfbc1_bjdqharfoe1_xbqi2KUcri.png?auto=compress%2Cformat&w=540&fit=max)
-
+DitroniX · STEM technology for the community · IPEC Power and Energy Controller
