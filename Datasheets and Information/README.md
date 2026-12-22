@@ -1,16 +1,22 @@
 # IPEC Power and Energy Controller datasheets and design information
 
+<!-- schematic-pdf-table:start -->
+## Schematic PDF downloads
+
+The colour PDF helps distinguish signals and connections when viewing the schematic on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and always use the drawing revision that matches your board.
+
+| Board revision | Colour PDF | BK (black) PDF |
+| --- | --- | --- |
+| ESP32E ATM90E32 SDK Production 1.2308.103P | [Colour](IPEC%20ESP32E%20ATM90E32%20SDK%20Production%201.2308.103P%20-%20Schematic.pdf) | Not Available |
+| ESP32UE ATM90E32 SDK Production 1.2308.103P | [Colour](IPEC%20ESP32UE%20ATM90E32%20SDK%20Production%201.2308.103P%20-%20Schematic.pdf) | Not Available |
+| ESP32E ATM90E32 SDK 1.2306.101 - BETA | [Colour](IPEC%20ESP32E%20ATM90E32%20SDK%201.2306.101%20-%20BETA%20Schematic.pdf) | Not Available |
+<!-- schematic-pdf-table:end -->
+
 <!-- ditronix-resource-guide -->
 
 Hardware reference files, component documents and design graphics available in this folder.
 
 [IPEC Power and Energy Controller documentation](https://ditronix.github.io/projects/ipec/) · [Certification](../Certification/README.md)
-
-## Schematics and system overviews (PDF)
-
-- [IPEC ESP32E ATM90E32 SDK 1.2306.101 - BETA Schematic](IPEC%20ESP32E%20ATM90E32%20SDK%201.2306.101%20-%20BETA%20Schematic.pdf)
-- [IPEC ESP32E ATM90E32 SDK Production 1.2308.103P - Schematic](IPEC%20ESP32E%20ATM90E32%20SDK%20Production%201.2308.103P%20-%20Schematic.pdf)
-- [IPEC ESP32UE ATM90E32 SDK Production 1.2308.103P - Schematic](IPEC%20ESP32UE%20ATM90E32%20SDK%20Production%201.2308.103P%20-%20Schematic.pdf)
 
 ## Datasheets, manuals and reference PDFs
 
@@ -58,7 +64,6 @@ Hardware reference files, component documents and design graphics available in t
 - [IPEC ESP32UE ATM90E32 SDK Production 1.2307.102P - Board Angled](IPEC%20ESP32UE%20ATM90E32%20SDK%20Production%201.2307.102P%20-%20Board%20Angled.jpg)
 - [IPEC ESP32UE ATM90E32 SDK Production 1.2307.102P - Board](IPEC%20ESP32UE%20ATM90E32%20SDK%20Production%201.2307.102P%20-%20Board.jpg)
 - [IPEC ESP32UE ATM90E32 SDK Production 1.2307.102P - Kit Angled](IPEC%20ESP32UE%20ATM90E32%20SDK%20Production%201.2307.102P%20-%20Kit%20Angled.jpg)
-- [IPEC ESP32UE ATM90E32 SDK Production 1.2308.103P - Schematic](IPEC%20ESP32UE%20ATM90E32%20SDK%20Production%201.2308.103P%20-%20Schematic.png)
 - [IPEC Power Energy Monitor Board Overview](IPEC%20Power%20Energy%20Monitor%20Board%20Overview.jpg)
 
 ## Other documents and files
@@ -73,9 +78,6 @@ Hardware reference files, component documents and design graphics available in t
 ------------
 
 This folder contains applicable datasheets and IPEC design information.
-
-
-
 
 #### **Further Information**
 
