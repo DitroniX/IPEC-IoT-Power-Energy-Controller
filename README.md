@@ -19,6 +19,12 @@ This repository retains documentation and firmware for the original IPEC board.
 
 -----------
 
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/ipec/) · [Code docs](https://docs.ditronix.net/code/IPEC-IoT-Power-Energy-Controller/) · [GitHub Wiki](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/wiki) · [Discussions](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/discussions)
+<!-- /ditronix-guide-links -->
+
 **IPEC** is an **IoT Power Energy Monitor and Controller.** 3 Phase, or 3 x Single Phase with DAC/PWM/MPPT/I2C Expansion Port Outputs
 
 **250112 UPDATED FIRMWARE**: [**FliX**](https://github.com/DitroniX/FLIX-DitroniX-Power-Energy-Monitors-Firmware) is an Integrated Firmware for DitroniX Power Energy Monitor SDK Boards
