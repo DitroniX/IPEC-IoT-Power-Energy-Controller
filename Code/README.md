@@ -10,7 +10,7 @@ Use this folder to explore the code and firmware for **IPEC Power and Energy Con
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/ipec/) · [GitHub Wiki](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/wiki) · [Discussions](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/discussions)
+[Project overview](https://docs.ditronix.net/projects/ipec/) · [GitHub Wiki](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/wiki/Updates) · [Discussions](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/discussions)
 <!-- /ditronix-guide-links -->
 
 ### Integrations and applications
